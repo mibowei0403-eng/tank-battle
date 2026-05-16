@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1a1a2e;
+    color: #eee;
+    font-family: 'Microsoft YaHei', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    text-align: center;
+}
+
+.header {
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    color: #e94560;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 1.2em;
+}
+
+.stat {
+    background: #16213e;
+    padding: 8px 20px;
+    border-radius: 8px;
+    border: 2px solid #e94560;
+}
+
+.stat span {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+#gameCanvas {
+    border: 4px solid #e94560;
+    border-radius: 8px;
+    background: #0f0f23;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(233, 69, 96, 0.3);
+}
+
+.controls {
+    margin-top: 15px;
+}
+
+.control-hint {
+    display: inline-block;
+    background: #16213e;
+    padding: 15px 25px;
+    border-radius: 8px;
+    border: 1px solid #0f3460;
+    text-align: left;
+}
+
+.control-hint p {
+    margin: 5px 0;
+    color: #aaa;
+}
+
+.control-hint strong {
+    color: #e94560;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.overlay.hidden {
+    display: none;
+}
+
+.overlay-content {
+    background: #16213e;
+    padding: 40px 60px;
+    border-radius: 12px;
+    border: 3px solid #e94560;
+    text-align: center;
+}
+
+.overlay-content h2 {
+    color: #e94560;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.overlay-content p {
+    color: #ccc;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.overlay-content span {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+button {
+    background: #e94560;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1em;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+button:hover {
+    background: #ff6b6b;
+    transform: scale(1.05);
+}
+
+@media (max-width: 850px) {
+    #gameCanvas {
+        width: 100%;
+        max-width: 800px;
+        height: auto;
+    }
+
+    .stats {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
